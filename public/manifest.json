@@ -1,0 +1,23 @@
+{
+  "name": "زاد للخدمات الطبية",
+  "short_name": "زاد",
+  "description": "منصة متخصصة في تقديم وتنسيق الخدمات الطبية",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#26C6C5",
+  "dir": "rtl",
+  "lang": "ar",
+  "icons": [
+    {
+      "src": "/images/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/images/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
